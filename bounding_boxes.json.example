@@ -1,0 +1,41 @@
+[
+  {
+    "region_id": 1,
+    "name": "Buffer Zone A",
+    "type": "buffer",
+    "points": [
+      [100, 150],
+      [300, 150],
+      [300, 300],
+      [100, 300]
+    ],
+    "safety_critical": false,
+    "description": "Primary buffer storage area"
+  },
+  {
+    "region_id": 2,
+    "name": "Safety Zone B",
+    "type": "safety",
+    "points": [
+      [400, 100],
+      [600, 100],
+      [600, 250],
+      [400, 250]
+    ],
+    "safety_critical": true,
+    "description": "Restricted access area - human detection required"
+  },
+  {
+    "region_id": 3,
+    "name": "Buffer Zone C",
+    "type": "buffer",
+    "points": [
+      [50, 400],
+      [250, 400],
+      [250, 550],
+      [50, 550]
+    ],
+    "safety_critical": false,
+    "description": "Secondary buffer area"
+  }
+]
