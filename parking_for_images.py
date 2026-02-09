@@ -2,7 +2,7 @@ import cv2
 import ult
 
 # Video capture
-cap = cv2.VideoCapture("captured_image.jpg")
+cap = cv2.VideoCapture("110x155.jpeg")
 assert cap.isOpened(), "Error reading video file"
 
 # Initialize parking management object
@@ -19,6 +19,7 @@ else:
     # Process the image
     results = parkingmanager(im0)
     print(results)  # access the output
+    print(parkingmanager.model.names)
 
     # Save the processed image
     cv2.imwrite("parking_management.png", results.plot_im)  # Save as PNG
